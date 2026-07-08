@@ -1,0 +1,519 @@
+/* =========================
+   General Styles
+========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+
+}
+
+.navbar-brand {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.nav-link {
+    font-size: 17px;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("../images/clgimage.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero p {
+    max-width: 500px;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: 18px;
+    margin-right: 15px;
+}
+.hero h1 {
+    animation: slideUp 1s ease;
+}
+
+.hero p {
+    animation: slideUp 1.3s ease;
+}
+
+.hero .btn {
+    animation: slideUp 1.6s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   About Section
+========================= */
+
+#about{
+    padding:100px 0;
+}
+
+#about img{
+    border-radius:20px;
+}
+
+#about h2{
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+#about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+
+/* =========================
+   Courses Section
+========================= */
+
+#courses{
+    padding:100px 0;
+}
+
+.course-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    object-position:center;
+    border-radius:20px 20px 0 0;
+}
+.course-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.course-card img{
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.course-card .card-body{
+
+    padding:30px;
+
+}
+
+.course-card h4{
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.course-card p{
+
+    color:#6c757d;
+
+    line-height:1.8;
+
+}
+
+
+/* =========================
+   Courses Section
+========================= */
+
+#courses{
+    padding:100px 0;
+}
+
+.course-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.course-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.course-card img{
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.course-card .card-body{
+
+    padding:30px;
+
+}
+
+.course-card h4{
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.course-card p{
+
+    color:#6c757d;
+
+    line-height:1.8;
+
+}
+
+
+
+/* =========================
+   Admissions Banner
+========================= */
+
+.admission-banner{
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+    url("../images/admission.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    padding:100px 0;
+
+    text-align:center;
+}
+
+.admission-banner h1{
+
+    font: size 52px;
+    font-weight:700;
+}
+
+.admission-banner p{
+
+    max-width:750px;
+    margin:auto;
+
+    font-size:22px;
+}
+
+.admission-banner .btn{
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+     margin:10px;
+}
+
+.admission-banner span{
+    letter-spacing:1px;
+}
+
+.admission-banner{
+    overflow:hidden;
+}
+
+.admission-banner::before{
+    transition: transform .6s ease;
+}
+
+.admission-banner:hover::before{
+    transform: scale(1.03);
+}
+
+
+
+
+/* =========================
+   Contact Section
+========================= */
+
+#contact{
+    padding:100px 0;
+}
+
+.contact-info{
+    background:#0056d6;
+    color:#fff;
+    padding:35px;
+    border-radius:20px;
+    height:100%;
+    transition:.3s;
+}
+
+.contact-info:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+.contact-info h3{
+    margin-bottom:35px;
+    font-weight:700;
+}
+
+.contact-info p{
+    margin-bottom:30px;
+    line-height:1.8;
+}
+
+.form-control{
+    height:55px;
+    border-radius:12px;
+    padding:15px;
+    font-size:17px;
+}
+
+textarea.form-control{
+    height:180px;
+    resize:none;
+}
+
+#contact button{
+    padding:15px 45px;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:600;
+    white-space:nowrap;
+    margin-top:10px;
+    transition:.3s;
+}
+
+.form-control:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 10px rgba(13,110,253,.25);
+}
+
+#contact button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(13,110,253,.3);
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+.footer{
+
+    background:#0f172a;
+
+    color:#fff;
+
+    padding:70px 0 20px;
+
+}
+
+.footer-logo{
+
+    color:#fff;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.footer h4{
+
+    margin-bottom:20px;
+
+    font-weight:600;
+
+}
+
+.footer p{
+
+    color:#cbd5e1;
+
+    line-height:1.8;
+
+}
+
+.footer-links{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer-links li{
+
+    margin-bottom:12px;
+
+}
+
+.footer-links a{
+
+    color:#cbd5e1;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#0d6efd;
+
+    padding-left:8px;
+
+}
+
+.social-icons{
+
+    margin-top:20px;
+
+}
+
+.social-icons a{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#1e293b;
+
+    color:white;
+
+    margin-right:10px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    font-size:20px;
+
+}
+
+.social-icons a:hover{
+
+    background:#0d6efd;
+
+    transform:translateY(-5px);
+
+}
+
+.footer hr{
+
+    border-color:#334155;
+
+    margin:40px 0 20px;
+
+}
+
+.footer-links a:hover{
+
+    color:#0d6efd;
+
+    padding-left:8px;
+
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+section{
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
